@@ -20,8 +20,8 @@ export const EmergencyCta = () => {
 
           <div className="relative grid items-center gap-10 lg:grid-cols-[auto_1fr_auto]">
             {/* Icon */}
-            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl bg-white/15 backdrop-blur lg:mx-0">
-              <Ambulance className="h-10 w-10" />
+            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-white/15 backdrop-blur lg:mx-0 lg:h-20 lg:w-20">
+              <Ambulance className="h-8 w-8 lg:h-10 lg:w-10" />
             </div>
 
             {/* Text */}

@@ -27,7 +27,7 @@ export const LegalLayout: React.FC<LegalLayoutProps> = ({
   return (
     <div className="bg-slate-50">
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 py-14 sm:py-16">
+      <section className="hero-surface py-14 sm:py-16">
         <div className="pointer-events-none absolute inset-0 opacity-20">
           <div className="absolute -left-24 top-0 h-96 w-96 rounded-full bg-blue-500 blur-3xl" />
           <div className="absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-indigo-500 blur-3xl" />

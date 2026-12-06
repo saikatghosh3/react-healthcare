@@ -55,7 +55,7 @@ export const App = () => {
         </AnimatePresence>
         <div className="flex flex-col min-h-screen">
           <Navigation />
-          <main className="flex-grow pt-32">
+          <main className="flex-grow">
             <Suspense fallback={<Loader />}>
               <Routes>
                 <Route path="/" element={<Home />} />

@@ -18,7 +18,7 @@ export const TestimonialCard: React.FC<TestimonialCardProps> = ({
   date,
 }) => {
   return (
-    <div className="group relative flex h-full flex-col rounded-2xl bg-white p-7 shadow-card ring-1 ring-slate-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-lift">
+    <div className="group relative flex h-full flex-col rounded-2xl bg-white p-6 shadow-card ring-1 ring-slate-100 transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
       {/* Quote icon */}
       <span className="absolute right-6 top-6 flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50">
         <Quote className="h-5 w-5 fill-blue-600 text-blue-600" />

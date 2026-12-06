@@ -1,14 +1,13 @@
-import React from 'react';
 import { Phone, Mail, MapPin, Clock, HeartPulse, ArrowUpRight } from 'lucide-react';
 
 export const ContactHero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 py-14 sm:py-16">
+    <section className="hero-surface py-14 sm:py-16">
       <div className="pointer-events-none absolute inset-0 opacity-20">
         <div className="absolute -left-24 -top-20 h-80 w-80 rounded-full bg-blue-500 blur-3xl" />
         <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-indigo-500 blur-3xl" />
       </div>
-      <div className="pointer-events-none absolute inset-0 bg-grid opacity-10" />
+      <div className="pointer-events-none absolute inset-0 hero-grid opacity-20" />
 
       <div className="relative container mx-auto px-4">
         <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
