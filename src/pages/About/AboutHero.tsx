@@ -19,13 +19,9 @@ const fadeUp = {
 
 export const AboutHero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50">
+    <section className="hero-surface">
       {/* Decorative background */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-24 -left-24 h-96 w-96 rounded-full bg-blue-200/40 blur-3xl" />
-        <div className="absolute right-0 top-1/3 h-96 w-96 rounded-full bg-cyan-200/40 blur-3xl" />
-        <div className="absolute inset-0 bg-grid opacity-60" />
-      </div>
+      <div className="pointer-events-none absolute inset-0 hero-grid opacity-30" />
 
       <div className="relative container mx-auto px-4 py-16 md:py-20 lg:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
@@ -37,8 +33,8 @@ export const AboutHero = () => {
               animate="show"
               custom={0}
             >
-              <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-card ring-1 ring-blue-100">
-                <ShieldCheck className="h-4 w-4 text-blue-600" />
+              <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-blue-200 ring-1 ring-white/15 backdrop-blur">
+                <ShieldCheck className="h-4 w-4 text-cyan-300" />
                 About HealthCare
               </span>
             </motion.div>
@@ -48,10 +44,10 @@ export const AboutHero = () => {
               initial="hidden"
               animate="show"
               custom={1}
-              className="mt-5 text-3xl font-extrabold leading-[1.15] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl text-balance"
+              className="mt-5 text-3xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-5xl text-balance"
             >
               Healthcare Driven by{' '}
-              <span className="text-blue-600">Compassion</span> &amp; Excellence
+              <span className="text-cyan-300">Compassion</span> &amp; Excellence
             </motion.h1>
 
             <motion.p
@@ -59,7 +55,7 @@ export const AboutHero = () => {
               initial="hidden"
               animate="show"
               custom={2}
-              className="mt-6 max-w-xl text-lg leading-relaxed text-slate-500"
+              className="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg"
             >
               For over two decades, we have been delivering world-class medical
               care with a patient-first approach — combining advanced technology,
@@ -75,14 +71,14 @@ export const AboutHero = () => {
             >
               <Link
                 to="/doctors"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-8 py-4 text-base font-semibold text-white shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-700"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-blue-700 shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-50 sm:px-8 sm:py-4 sm:text-base"
               >
                 Meet Our Doctors
                 <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-blue-700 ring-1 ring-blue-200 transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-50"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white/10 px-6 py-3 text-sm font-semibold text-white ring-1 ring-white/20 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/15 sm:px-8 sm:py-4 sm:text-base"
               >
                 Contact Us
               </Link>
@@ -96,18 +92,18 @@ export const AboutHero = () => {
               custom={4}
               className="mt-10 grid max-w-lg grid-cols-3 gap-4"
             >
-              <div>
-                <p className="text-3xl font-extrabold text-blue-600">25+</p>
-                <p className="text-sm text-slate-500">Years of Care</p>
-              </div>
-              <div>
-                <p className="text-3xl font-extrabold text-blue-600">15K+</p>
-                <p className="text-sm text-slate-500">Patients Treated</p>
-              </div>
-              <div>
-                <p className="text-3xl font-extrabold text-blue-600">98%</p>
-                <p className="text-sm text-slate-500">Satisfaction</p>
-              </div>
+               <div>
+                 <p className="text-3xl font-extrabold text-cyan-300">25+</p>
+                 <p className="text-sm text-slate-400">Years of Care</p>
+               </div>
+               <div>
+                 <p className="text-3xl font-extrabold text-cyan-300">15K+</p>
+                 <p className="text-sm text-slate-400">Patients Treated</p>
+               </div>
+               <div>
+                 <p className="text-3xl font-extrabold text-cyan-300">98%</p>
+                 <p className="text-sm text-slate-400">Satisfaction</p>
+               </div>
             </motion.div>
           </div>
 
@@ -120,7 +116,7 @@ export const AboutHero = () => {
           >
             <div className="relative">
               {/* Main image */}
-              <div className="overflow-hidden rounded-[2rem] ring-8 ring-white shadow-lift">
+              <div className="overflow-hidden rounded-[2rem] ring-1 ring-white/15 shadow-lift">
                 <img
                   src={heroMainImage}
                   alt="Doctor consulting with a patient"
@@ -130,7 +126,7 @@ export const AboutHero = () => {
               </div>
 
               {/* Secondary image */}
-              <div className="absolute -bottom-8 -left-6 hidden w-36 overflow-hidden rounded-2xl border-4 border-white shadow-card sm:block">
+              <div className="absolute -bottom-8 -left-6 hidden w-36 overflow-hidden rounded-2xl border-4 border-slate-900 shadow-card sm:block">
                 <img
                   src={heroSecondaryImage}
                   alt="Laboratory analysis"

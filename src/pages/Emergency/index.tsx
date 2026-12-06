@@ -1,4 +1,3 @@
-import React from 'react';
 import {
   Phone,
   Ambulance,
@@ -55,14 +54,14 @@ const locations = [
 
 export const Emergency = () => {
   return (
-    <div className="min-h-screen pt-20 bg-slate-50">
+    <div className="min-h-screen bg-slate-50">
       {/* ===== EMERGENCY BANNER ===== */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-red-700 via-red-600 to-rose-700 py-12 sm:py-16">
+      <section className="hero-surface py-12 sm:py-16">
         <div className="pointer-events-none absolute inset-0 opacity-20">
           <div className="absolute -left-20 -top-20 h-80 w-80 rounded-full bg-orange-400 blur-3xl" />
           <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-rose-400 blur-3xl" />
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-grid opacity-10" />
+        <div className="pointer-events-none absolute inset-0 hero-grid opacity-20" />
 
         <div className="relative container mx-auto flex flex-col items-center gap-8 px-4 text-center lg:flex-row lg:justify-between lg:text-left">
           <div className="flex flex-col items-center gap-4 lg:flex-row lg:items-start lg:text-left">
@@ -77,7 +76,7 @@ export const Emergency = () => {
               <h1 className="mt-4 text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">
                 We're Ready When<br />Every Second Counts
               </h1>
-              <p className="mt-3 max-w-xl text-red-100">
+              <p className="mt-3 max-w-xl text-blue-100/90">
                 Immediate medical care, rapid response and life-saving expertise — available
                 around the clock at nine locations across the city.
               </p>
@@ -87,7 +86,7 @@ export const Emergency = () => {
           <div className="flex flex-col items-center gap-4">
             <a
               href="tel:911"
-              className="group inline-flex items-center gap-3 rounded-full bg-white px-8 py-5 text-lg font-extrabold text-red-600 shadow-lift transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
+              className="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-4 text-base font-extrabold text-red-600 shadow-lift transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl sm:px-8 sm:py-5 sm:text-lg"
             >
               <span className="relative flex h-4 w-4">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-500 opacity-75" />
@@ -96,7 +95,7 @@ export const Emergency = () => {
               <Phone className="h-6 w-6 text-red-600 transition-transform duration-300 group-hover:rotate-12" />
               <span className="tracking-wide">CALL 911</span>
             </a>
-            <p className="text-sm font-semibold text-red-100">Free · Available 24/7 · Everywhere</p>
+            <p className="text-sm font-semibold text-blue-100/90">Free · Available 24/7 · Everywhere</p>
           </div>
         </div>
       </section>
@@ -144,12 +143,12 @@ export const Emergency = () => {
           {services.map((s) => (
             <div
               key={s.title}
-              className="group relative overflow-hidden rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lift"
+              className="group relative overflow-hidden rounded-2xl border border-slate-100 bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift sm:p-6"
             >
-              <div className={`flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br ${s.color} text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3`}>
-                <s.icon className="h-7 w-7" />
+              <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br ${s.color} text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3`}>
+                <s.icon className="h-6 w-6" />
               </div>
-              <h3 className="mt-5 text-lg font-bold text-slate-900">{s.title}</h3>
+              <h3 className="mt-4 text-base font-bold text-slate-900 sm:text-lg">{s.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-500">{s.text}</p>
             </div>
           ))}
@@ -239,7 +238,7 @@ export const Emergency = () => {
           {locations.map((loc) => (
             <div
               key={loc.name}
-              className="group flex flex-col rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lift"
+              className="group flex flex-col rounded-2xl border border-slate-100 bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift sm:p-6"
             >
               <div className="flex items-center gap-3">
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-red-50 text-red-600 transition-colors duration-300 group-hover:bg-red-600 group-hover:text-white">
@@ -289,7 +288,7 @@ export const Emergency = () => {
               <div className="mt-8 flex flex-wrap justify-center gap-4">
                 <a
                   href="tel:911"
-                  className="inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-red-500 to-rose-600 px-8 py-4 text-lg font-extrabold text-white shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:from-red-600 hover:to-rose-700"
+                  className="inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-red-500 to-rose-600 px-6 py-3.5 text-base font-extrabold text-white shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:from-red-600 hover:to-rose-700 sm:px-8 sm:py-4 sm:text-lg"
                 >
                   <Phone className="h-6 w-6" /> CALL 911
                 </a>

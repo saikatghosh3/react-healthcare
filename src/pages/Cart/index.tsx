@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Trash2, ArrowLeft, ShoppingBag } from 'lucide-react';
 import { PaymentModal } from '../../components/PaymentModal';
@@ -45,7 +45,7 @@ export const Cart = () => {
 
   if (cart.length === 0) {
     return (
-      <div className="min-h-screen pt-20 bg-gray-50">
+      <div className="min-h-screen bg-gray-50">
         <div className="container mx-auto px-4 py-8">
           <div className="text-center">
             <ShoppingBag className="h-16 w-16 text-gray-400 mx-auto mb-4" />
@@ -64,7 +64,7 @@ export const Cart = () => {
   }
 
   return (
-    <div className="min-h-screen pt-20 bg-gray-50">
+    <div className="min-h-screen bg-gray-50">
       <div className="container mx-auto px-4 py-8">
         <div className="flex items-center mb-8">
           <button

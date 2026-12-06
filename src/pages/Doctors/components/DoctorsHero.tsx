@@ -12,12 +12,12 @@ const fadeUp = {
 
 export const DoctorsHero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-800 text-white">
+    <section className="hero-surface">
       {/* Decorative background */}
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-cyan-400/20 blur-3xl" />
         <div className="absolute -bottom-24 -left-24 h-96 w-96 rounded-full bg-indigo-400/20 blur-3xl" />
-        <div className="absolute inset-0 bg-grid opacity-40" />
+        <div className="absolute inset-0 hero-grid opacity-30" />
       </div>
 
       <div className="relative container mx-auto px-4 py-16 md:py-20">

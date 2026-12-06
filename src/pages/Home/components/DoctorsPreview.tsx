@@ -20,7 +20,7 @@ export const DoctorsPreview = () => {
           description="A dedicated team of board-certified specialists committed to your health and well-being."
         />
 
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {featuredDoctors.map((doctor, index) => (
             <motion.div
               key={doctor.id}
@@ -31,10 +31,10 @@ export const DoctorsPreview = () => {
             >
               <Link
                 to={`/doctors/${doctor.id}`}
-                className="group block overflow-hidden rounded-2xl bg-white shadow-card transition-all duration-300 hover:-translate-y-2 hover:shadow-lift"
+                className="group block overflow-hidden rounded-2xl bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
               >
                 {/* Photo */}
-                <div className="relative aspect-[4/5] overflow-hidden bg-blue-50">
+                <div className="relative aspect-[4/4.5] overflow-hidden bg-blue-50">
                   <img
                     src={doctor.image}
                     alt={doctor.name}
@@ -49,7 +49,7 @@ export const DoctorsPreview = () => {
                 </div>
 
                 {/* Info */}
-                <div className="p-5">
+                <div className="p-4">
                   <h3 className="font-bold text-slate-900 transition-colors duration-300 group-hover:text-blue-600">
                     {doctor.name}
                   </h3>

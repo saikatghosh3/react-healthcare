@@ -53,7 +53,7 @@ export const CtaBanner = () => {
             >
               <Link
                 to="/doctors"
-                className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-8 py-4 font-semibold text-blue-700 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-50 sm:w-auto"
+                className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-blue-700 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-50 sm:w-auto sm:px-8 sm:py-4 sm:text-base"
               >
                 <Calendar className="h-5 w-5" />
                 Book an Appointment
@@ -61,7 +61,7 @@ export const CtaBanner = () => {
               </Link>
               <Link
                 to="/contact"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white/15 px-8 py-4 font-semibold text-white ring-1 ring-white/30 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/25 sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white/15 px-6 py-3 text-sm font-semibold text-white ring-1 ring-white/30 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/25 sm:w-auto sm:px-8 sm:py-4 sm:text-base"
               >
                 <MessageSquare className="h-5 w-5" />
                 Contact Us

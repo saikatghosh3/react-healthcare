@@ -15,7 +15,8 @@ import {
   ShieldCheck,
   Clock,
   Headphones,
-  Quote
+  Quote,
+  Users
 } from 'lucide-react';
 
 const branches = ['Main Branch', 'North Branch', 'South Branch', 'City Center', 'Lakeview'];
@@ -76,7 +77,7 @@ export const Feedback = () => {
 
   if (submitted) {
     return (
-      <div className="min-h-screen pt-20">
+      <div className="min-h-screen">
         <div className="flex min-h-[80vh] items-center justify-center bg-gradient-to-br from-emerald-50 via-white to-teal-50 px-4">
           <div className="w-full max-w-lg rounded-3xl bg-white p-8 text-center shadow-card sm:p-12">
             <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-emerald-100">
@@ -116,14 +117,14 @@ export const Feedback = () => {
   }
 
   return (
-    <div className="min-h-screen pt-20">
+    <div className="min-h-screen">
       {/* ===== HERO ===== */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900 py-16 sm:py-20">
+      <section className="hero-surface py-16 sm:py-20">
         <div className="pointer-events-none absolute inset-0 opacity-20">
           <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-emerald-500 blur-3xl" />
           <div className="absolute -right-10 top-10 h-72 w-72 rounded-full bg-teal-400 blur-3xl" />
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-grid opacity-10" />
+        <div className="pointer-events-none absolute inset-0 hero-grid opacity-20" />
         <div className="relative container mx-auto px-4 text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-emerald-300">
             <Sparkles className="h-4 w-4" /> Your Voice Matters

@@ -25,7 +25,7 @@ export const DoctorCard: React.FC<DoctorCardProps> = ({
       {/* Top row: avatar + identity */}
       <div className="flex items-start gap-4">
         <div className="relative shrink-0">
-          <div className="h-24 w-24 overflow-hidden rounded-2xl bg-blue-50 ring-1 ring-slate-100">
+          <div className="h-20 w-20 overflow-hidden rounded-2xl bg-blue-50 ring-1 ring-slate-100">
             <img
               src={doctor.image}
               alt={doctor.name}

@@ -1,4 +1,3 @@
-import React from 'react';
 import {
   Home,
   Truck,
@@ -55,15 +54,15 @@ const inputClass =
 
 export const HomeCollection = () => {
   return (
-    <div className="min-h-screen pt-20 overflow-x-hidden">
+    <div className="min-h-screen overflow-x-hidden">
       {/* ===== HERO ===== */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-teal-950 to-emerald-900 py-16 sm:py-24">
+      <section className="hero-surface py-16 sm:py-24">
         <div className="pointer-events-none absolute inset-0 opacity-20">
           <div className="absolute -left-24 top-0 h-96 w-96 rounded-full bg-teal-400 blur-3xl" />
           <div className="absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-emerald-500 blur-3xl" />
           <div className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-400 blur-3xl" />
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-grid opacity-10" />
+        <div className="pointer-events-none absolute inset-0 hero-grid opacity-20" />
 
         <div className="relative container mx-auto grid items-center gap-12 px-4 lg:grid-cols-2">
           <div>
@@ -153,12 +152,12 @@ export const HomeCollection = () => {
             {features.map((f) => (
               <div
                 key={f.title}
-                className="group rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lift"
+                className="group rounded-2xl border border-slate-100 bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift sm:p-6"
               >
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
-                  <f.icon className="h-7 w-7" />
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                  <f.icon className="h-6 w-6" />
                 </div>
-                <h3 className="mt-5 text-lg font-bold text-slate-900">{f.title}</h3>
+                <h3 className="mt-4 text-base font-bold text-slate-900 sm:text-lg">{f.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-500">{f.text}</p>
               </div>
             ))}
@@ -185,12 +184,12 @@ export const HomeCollection = () => {
             {testCategories.map((t) => (
               <div
                 key={t.label}
-                className="group relative overflow-hidden rounded-3xl border border-slate-100 bg-slate-50/60 p-7 transition-all duration-300 hover:border-emerald-200 hover:bg-white hover:shadow-lift"
+                className="group relative overflow-hidden rounded-2xl border border-slate-100 bg-slate-50/60 p-5 transition-all duration-300 hover:border-emerald-200 hover:bg-white hover:shadow-lift sm:p-6"
               >
-                <div className={`flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br ${t.color} text-white shadow-soft`}>
-                  <t.icon className="h-7 w-7" />
+                <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br ${t.color} text-white shadow-soft`}>
+                  <t.icon className="h-6 w-6" />
                 </div>
-                <h3 className="mt-5 text-lg font-bold text-slate-900">{t.label}</h3>
+                <h3 className="mt-4 text-base font-bold text-slate-900 sm:text-lg">{t.label}</h3>
                 <p className="mt-1 text-sm font-medium text-emerald-600">{t.count}+ test panels</p>
                 <div className="mt-4 flex items-center gap-2 text-sm font-semibold text-slate-400 transition-colors group-hover:text-emerald-600">
                   View panel <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -280,7 +279,7 @@ export const HomeCollection = () => {
 
             <form
               onSubmit={(e) => e.preventDefault()}
-              className="rounded-3xl border border-slate-100 bg-white p-7 shadow-card sm:p-9"
+              className="rounded-2xl border border-slate-100 bg-white p-5 shadow-card sm:p-7"
             >
               <h3 className="text-lg font-bold text-slate-900">Request Home Collection</h3>
               <div className="mt-6 grid gap-5 sm:grid-cols-2">

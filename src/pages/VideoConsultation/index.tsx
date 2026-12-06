@@ -1,4 +1,3 @@
-import React from 'react';
 import {
   Video,
   CalendarCheck,
@@ -51,15 +50,15 @@ const testimonials = [
 
 export const VideoConsultation = () => {
   return (
-    <div className="min-h-screen pt-20 overflow-x-hidden">
+    <div className="min-h-screen overflow-x-hidden">
       {/* ===== HERO ===== */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 py-16 sm:py-24">
+      <section className="hero-surface py-16 sm:py-24">
         <div className="pointer-events-none absolute inset-0 opacity-20">
           <div className="absolute -left-24 top-0 h-96 w-96 rounded-full bg-blue-500 blur-3xl" />
           <div className="absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-indigo-500 blur-3xl" />
           <div className="absolute left-1/2 top-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-400 blur-3xl" />
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-grid opacity-10" />
+        <div className="pointer-events-none absolute inset-0 hero-grid opacity-20" />
 
         <div className="relative container mx-auto grid items-center gap-12 px-4 lg:grid-cols-2">
           <div>
@@ -157,12 +156,12 @@ export const VideoConsultation = () => {
             {benefits.map((b) => (
               <div
                 key={b.title}
-                className="group rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lift"
+                className="group rounded-2xl border border-slate-100 bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift sm:p-6"
               >
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
-                  <b.icon className="h-7 w-7" />
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                  <b.icon className="h-6 w-6" />
                 </div>
-                <h3 className="mt-5 text-lg font-bold text-slate-900">{b.title}</h3>
+                <h3 className="mt-4 text-base font-bold text-slate-900 sm:text-lg">{b.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-500">{b.text}</p>
               </div>
             ))}
@@ -189,12 +188,12 @@ export const VideoConsultation = () => {
             {specialties.map((s) => (
               <div
                 key={s.label}
-                className="group flex flex-col items-center rounded-3xl border border-slate-100 bg-slate-50/60 p-6 text-center transition-all duration-300 hover:-translate-y-1.5 hover:border-blue-200 hover:bg-white hover:shadow-lift"
+                className="group flex flex-col items-center rounded-2xl border border-slate-100 bg-slate-50/60 p-4 text-center transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:bg-white hover:shadow-lift sm:p-5"
               >
-                <div className={`flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br ${s.color} text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3`}>
-                  <s.icon className="h-7 w-7" />
+                <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br ${s.color} text-white shadow-soft transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3`}>
+                  <s.icon className="h-6 w-6" />
                 </div>
-                <p className="mt-4 text-sm font-bold text-slate-800">{s.label}</p>
+                <p className="mt-3 text-sm font-bold text-slate-800">{s.label}</p>
                 <span className="mt-1 text-xs font-medium text-blue-600">Book Online</span>
               </div>
             ))}
@@ -216,11 +215,11 @@ export const VideoConsultation = () => {
 
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {howItWorks.map((h, i) => (
-              <div key={h.title} className="relative rounded-3xl border border-slate-100 bg-white p-7 shadow-card">
-                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 text-lg font-extrabold text-white shadow-soft">
+              <div key={h.title} className="relative rounded-2xl border border-slate-100 bg-white p-5 shadow-card sm:p-6">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 text-lg font-extrabold text-white shadow-soft">
                   {i + 1}
                 </span>
-                <h3 className="mt-5 text-lg font-bold text-slate-900">{h.title}</h3>
+                <h3 className="mt-4 text-base font-bold text-slate-900 sm:text-lg">{h.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-500">{h.text}</p>
                 {i < howItWorks.length - 1 && (
                   <ArrowRight className="absolute -right-5 top-1/2 hidden h-5 w-5 -translate-y-1/2 text-blue-300 lg:block" />
@@ -247,7 +246,7 @@ export const VideoConsultation = () => {
             {testimonials.map((t) => (
               <div
                 key={t.name}
-                className="flex flex-col rounded-3xl border border-slate-100 bg-slate-50/60 p-7 transition-all duration-300 hover:-translate-y-1.5 hover:bg-white hover:shadow-lift"
+                className="flex flex-col rounded-2xl border border-slate-100 bg-slate-50/60 p-5 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lift sm:p-6"
               >
                 <div className="flex gap-1">
                   {Array.from({ length: t.stars }).map((_, i) => (

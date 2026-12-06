@@ -69,7 +69,7 @@ export const HealthPackages = () => {
             description="Appropriate health packages for every age group, giving you complete peace of mind with early detection and prevention."
           />
 
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {packages.map((pkg, index) => (
               <motion.div
                 key={pkg.id}
@@ -77,7 +77,7 @@ export const HealthPackages = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="relative flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card transition-all duration-300 hover:-translate-y-2 hover:shadow-lift"
+                className="relative flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
               >
                 {pkg.popular && (
                   <span className="absolute right-4 top-4 z-10 rounded-full bg-amber-400 px-3 py-1 text-xs font-bold text-amber-900 shadow">
@@ -85,7 +85,7 @@ export const HealthPackages = () => {
                   </span>
                 )}
 
-                <div className="relative h-40 overflow-hidden">
+                <div className="relative h-36 overflow-hidden">
                   <img
                     src={pkg.image}
                     alt={pkg.title}
@@ -96,8 +96,8 @@ export const HealthPackages = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent" />
                 </div>
 
-                <div className="flex flex-1 flex-col p-6">
-                  <h3 className="text-lg font-bold leading-snug text-slate-900">
+                <div className="flex flex-1 flex-col p-5">
+                  <h3 className="text-base font-bold leading-snug text-slate-900">
                     {pkg.title}
                   </h3>
                   <p className="mt-2 text-sm text-slate-500">{pkg.description}</p>
@@ -117,8 +117,8 @@ export const HealthPackages = () => {
                     ))}
                   </ul>
 
-                  <div className="mt-auto flex items-center justify-between border-t border-slate-100 pt-5">
-                    <span className="text-xl font-extrabold text-blue-600">
+                  <div className="mt-auto flex items-center justify-between border-t border-slate-100 pt-4">
+                    <span className="text-lg font-extrabold text-blue-600">
                       {pkg.price}
                     </span>
                     <Link
@@ -143,7 +143,7 @@ export const HealthPackages = () => {
           >
             <Link
               to="/services"
-              className="group inline-flex items-center gap-2 rounded-full bg-white/10 px-8 py-4 font-semibold text-white ring-1 ring-white/30 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/20"
+              className="group inline-flex items-center gap-2 rounded-full bg-white/10 px-6 py-3 text-sm font-semibold text-white ring-1 ring-white/30 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/20 sm:px-8 sm:py-4 sm:text-base"
             >
               View all packages
               <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />

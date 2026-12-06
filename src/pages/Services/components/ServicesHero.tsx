@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import {
   Stethoscope,
@@ -24,10 +23,8 @@ const stats = [
 
 export const ServicesHero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50">
-      <div className="absolute inset-0 bg-grid opacity-[0.35]" />
-      <div className="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-blue-200/40 blur-3xl" />
-      <div className="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-cyan-200/40 blur-3xl" />
+    <section className="hero-surface">
+      <div className="absolute inset-0 hero-grid opacity-30" />
 
       <div className="relative container mx-auto px-4 py-16 lg:py-24">
         <motion.div
@@ -36,17 +33,17 @@ export const ServicesHero = () => {
           transition={{ duration: 0.6, ease: 'easeOut' }}
           className="mx-auto max-w-4xl text-center"
         >
-          <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-blue-600 shadow-sm">
-            <Stethoscope className="h-4 w-4" />
+          <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-blue-200 ring-1 ring-white/15 backdrop-blur">
+            <Stethoscope className="h-4 w-4 text-cyan-300" />
             Our Services
           </span>
 
-          <h1 className="mt-5 text-balance text-3xl font-extrabold leading-snug tracking-tight text-slate-900 md:text-4xl lg:text-5xl">
+          <h1 className="mt-5 text-balance text-3xl font-extrabold leading-snug tracking-tight text-white md:text-4xl lg:text-5xl">
             Complete healthcare,{' '}
-            <span className="text-blue-600">under one roof</span>
+            <span className="text-cyan-300">under one roof</span>
           </h1>
 
-          <p className="mx-auto mt-5 max-w-3xl text-lg leading-relaxed text-slate-600 md:text-xl">
+          <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-slate-300 sm:text-lg md:text-xl">
             From routine check-ups to advanced diagnostics and emergency care,
             our expert team delivers world-class medical services with the
             latest technology and compassionate care.
@@ -57,9 +54,9 @@ export const ServicesHero = () => {
               <a
                 key={href}
                 href={href}
-                className="group inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 shadow-sm transition-all hover:border-blue-300 hover:text-blue-700 hover:shadow-card"
+                className="group inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-5 py-2.5 text-sm font-semibold text-slate-200 backdrop-blur transition-all hover:border-cyan-300/50 hover:text-white hover:shadow-card"
               >
-                <Icon className="h-4 w-4 text-blue-600" />
+                <Icon className="h-4 w-4 text-cyan-300" />
                 {label}
                 <ArrowRight className="h-3.5 w-3.5 opacity-40 transition-all group-hover:translate-x-0.5 group-hover:opacity-100" />
               </a>
@@ -76,12 +73,12 @@ export const ServicesHero = () => {
           {stats.map((stat) => (
             <div
               key={stat.label}
-              className="rounded-2xl border border-white/60 bg-white/70 px-6 py-6 text-center shadow-soft backdrop-blur"
+              className="rounded-2xl border border-white/10 bg-white/5 px-6 py-6 text-center shadow-soft backdrop-blur"
             >
-              <div className="text-3xl font-extrabold text-blue-600">
+              <div className="text-3xl font-extrabold text-cyan-300">
                 {stat.value}
               </div>
-              <div className="mt-1 text-sm font-medium text-slate-500">
+              <div className="mt-1 text-sm font-medium text-slate-400">
                 {stat.label}
               </div>
             </div>

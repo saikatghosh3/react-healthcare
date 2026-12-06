@@ -38,9 +38,9 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
   };
 
   return (
-    <div className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-slate-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-lift">
+    <div className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-slate-100 transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
       {/* Image */}
-      <Link to={link} className="relative block h-52 overflow-hidden bg-gray-50">
+      <Link to={link} className="relative block h-44 overflow-hidden bg-gray-50 sm:h-48">
         <img
           src={image}
           alt={title}
@@ -60,9 +60,9 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
       </Link>
 
       {/* Body */}
-      <div className="flex flex-1 flex-col p-6">
+      <div className="flex flex-1 flex-col p-5">
         <Link to={link}>
-          <h3 className="text-xl font-bold text-slate-900 transition-colors duration-300 group-hover:text-blue-600">
+          <h3 className="text-lg font-bold text-slate-900 transition-colors duration-300 group-hover:text-blue-600">
             {title}
           </h3>
         </Link>
@@ -90,7 +90,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
         )}
 
         {/* Actions */}
-        <div className="mt-auto flex items-center gap-3 border-t border-slate-100 pt-5">
+        <div className="mt-auto flex items-center gap-3 border-t border-slate-100 pt-4">
           <Link
             to={link}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"

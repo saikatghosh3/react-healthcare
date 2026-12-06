@@ -25,13 +25,9 @@ const fadeUp = {
 
 export const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50">
+    <section className="hero-surface">
       {/* Decorative background */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-24 -left-24 h-96 w-96 rounded-full bg-blue-200/40 blur-3xl" />
-        <div className="absolute top-1/3 -right-24 h-96 w-96 rounded-full bg-cyan-200/40 blur-3xl" />
-        <div className="absolute inset-0 bg-grid opacity-60" />
-      </div>
+      <div className="pointer-events-none absolute inset-0 hero-grid opacity-30" />
 
       <div className="relative container mx-auto px-4 py-16 md:py-20 lg:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
@@ -43,8 +39,8 @@ export const Hero = () => {
               animate="show"
               custom={0}
             >
-              <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-card ring-1 ring-blue-100">
-                <ShieldCheck className="h-4 w-4 text-blue-600" />
+              <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-blue-200 ring-1 ring-white/15 backdrop-blur">
+                <ShieldCheck className="h-4 w-4 text-cyan-300" />
                 Trusted Healthcare Provider
               </span>
             </motion.div>
@@ -54,13 +50,13 @@ export const Hero = () => {
               initial="hidden"
               animate="show"
               custom={1}
-              className="mt-5 text-3xl font-extrabold leading-[1.15] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl text-balance"
+              className="mt-5 text-3xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-5xl text-balance"
             >
               Your Health,{' '}
-              <span className="relative text-blue-600">
+              <span className="relative text-cyan-300">
                 Our Priority
                 <svg
-                  className="absolute -bottom-2 left-0 h-3 w-full text-blue-300"
+                  className="absolute -bottom-2 left-0 h-3 w-full text-cyan-400/60"
                   viewBox="0 0 200 12"
                   fill="none"
                   preserveAspectRatio="none"
@@ -80,7 +76,7 @@ export const Hero = () => {
               initial="hidden"
               animate="show"
               custom={2}
-              className="mt-6 max-w-xl text-lg leading-relaxed text-slate-500"
+              className="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg"
             >
               Experience world-class healthcare with our team of expert medical
               professionals, state-of-the-art technology and compassionate care
@@ -96,7 +92,7 @@ export const Hero = () => {
             >
               <Link
                 to="/doctors"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-8 py-4 text-base font-semibold text-white shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-700"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-blue-700 shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-50 sm:px-8 sm:py-4 sm:text-base"
               >
                 <Calendar className="h-5 w-5" />
                 Book an Appointment
@@ -104,7 +100,7 @@ export const Hero = () => {
               </Link>
               <Link
                 to="/services"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-blue-700 ring-1 ring-blue-200 transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-50"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white/10 px-6 py-3 text-sm font-semibold text-white ring-1 ring-white/20 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/15 sm:px-8 sm:py-4 sm:text-base"
               >
                 Explore Services
               </Link>
@@ -143,23 +139,23 @@ export const Hero = () => {
                       />
                     ))}
                   </div>
-                  <p className="text-sm font-medium text-slate-600">
+                  <p className="text-sm font-medium text-slate-300">
                     15,000+ happy patients
                   </p>
                 </div>
               </div>
 
-              <div className="hidden h-10 w-px bg-slate-200 sm:block" />
+              <div className="hidden h-10 w-px bg-white/15 sm:block" />
 
               <a
                 href="tel:911"
-                className="flex items-center gap-2 text-slate-700 transition-colors hover:text-blue-600"
+                className="flex items-center gap-2 text-slate-200 transition-colors hover:text-white"
               >
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-50">
-                  <Phone className="h-5 w-5 text-red-600" />
+                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-500/15">
+                  <Phone className="h-5 w-5 text-red-400" />
                 </span>
                 <span>
-                  <span className="block text-xs text-slate-500">Emergency</span>
+                  <span className="block text-xs text-slate-400">Emergency</span>
                   <span className="block text-sm font-bold">Call +911</span>
                 </span>
               </a>
@@ -175,7 +171,7 @@ export const Hero = () => {
           >
             <div className="relative">
               {/* Main image */}
-              <div className="overflow-hidden rounded-[2rem] ring-8 ring-white shadow-lift">
+              <div className="overflow-hidden rounded-[2rem] ring-1 ring-white/15 shadow-lift">
                 <img
                   src={heroDoctorImage}
                   alt="Doctor smiling with colleague at HealthCare"
@@ -185,7 +181,7 @@ export const Hero = () => {
               </div>
 
               {/* Small secondary image */}
-              <div className="absolute -bottom-8 -left-6 hidden w-36 overflow-hidden rounded-2xl border-4 border-white shadow-card sm:block">
+              <div className="absolute -bottom-8 -left-6 hidden w-36 overflow-hidden rounded-2xl border-4 border-slate-900 shadow-card sm:block">
                 <img
                   src={heroCheckupImage}
                   alt="Health check-up consultation"

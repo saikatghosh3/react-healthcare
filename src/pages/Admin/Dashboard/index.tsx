@@ -95,7 +95,7 @@ export const AdminDashboard = () => {
   return (
     <div className="min-h-screen bg-slate-50 pb-16">
       {/* Header banner */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 py-10">
+      <section className="hero-surface py-10">
         <div className="pointer-events-none absolute inset-0 opacity-20">
           <div className="absolute -left-16 top-0 h-64 w-64 rounded-full bg-blue-500 blur-3xl" />
           <div className="absolute -right-16 bottom-0 h-64 w-64 rounded-full bg-indigo-500 blur-3xl" />

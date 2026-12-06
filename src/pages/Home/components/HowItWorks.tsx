@@ -95,7 +95,7 @@ export const HowItWorks = () => {
         >
           <Link
             to="/doctors"
-            className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-8 py-4 font-semibold text-white shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-700"
+            className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lift transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-700 sm:px-8 sm:py-4 sm:text-base"
           >
             Start Your Journey Today
           </Link>

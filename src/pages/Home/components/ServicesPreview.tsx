@@ -118,16 +118,16 @@ export const ServicesPreview = () => {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.15 }}
-          className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3"
+          className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
         >
           {services.map((service) => (
             <motion.div key={service.id} variants={item}>
               <Link
                 to={service.link}
-                className="group block h-full overflow-hidden rounded-2xl bg-white shadow-card transition-all duration-300 hover:-translate-y-2 hover:shadow-lift"
+                className="group block h-full overflow-hidden rounded-2xl bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
               >
                 {/* Image */}
-                <div className="relative h-52 overflow-hidden">
+                <div className="relative h-44 overflow-hidden">
                   <img
                     src={service.image}
                     alt={service.title}
@@ -147,8 +147,8 @@ export const ServicesPreview = () => {
                 </div>
 
                 {/* Body */}
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-slate-900 transition-colors duration-300 group-hover:text-blue-600">
+                <div className="p-5">
+                  <h3 className="text-lg font-bold text-slate-900 transition-colors duration-300 group-hover:text-blue-600">
                     {service.title}
                   </h3>
                   <p className="mt-2 line-clamp-2 text-slate-500">
